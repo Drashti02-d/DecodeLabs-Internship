@@ -25,6 +25,11 @@ responses = {
         "My name is D-AI-Bot.",
         "I am D-AI-Bot, your AI assistant."
     ],
+    
+    "who are you": [
+        "My name is D-AI-Bot.",
+        "I am D-AI-Bot, your AI assistant."
+    ],
 
     "purpose":[
         "My purpose is to assist, inform, and support users.I can answer questions, provide guidance, share knowledge, and help make tasks easier through conversation."
@@ -35,8 +40,7 @@ responses = {
     ],
 
     "python": [
-        "Python is a powerful programming language.",
-        "Python is widely used in AI, Data Science, and Web Development."
+        "Python is a powerful programming language. Python is widely used in AI, Data Science, and Web Development."
     ],
 
     "ai": [
@@ -73,10 +77,14 @@ def get_response(user_input):
 
 • hello
 • how are you
+• who are you
 • your name
+• purpose
 • time
 • date
 • python
+• ai
+• code
 • help me
 • bye
 """
@@ -92,7 +100,7 @@ Example:
 - Write Python program for factorial
 - Explain loops in Python
 """
-    if "calculator in python" in user_input:
+    if "calculator" in user_input:
      return """
 num1 = float(input("Enter first number: "))
 num2 = float(input("Enter second number: "))
